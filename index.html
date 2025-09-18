@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT MARK LIST</title>
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class=" d-flex justify-content-center align-items-center"
+        style="width: 100%; height: 100vh; background-color: rgba(222, 184, 135, 0.568); ">
+        <div class="row w-100 justify-content-center">
+            <div class="col-4"></div>
+            <div class="col-4">
+                <h1 class="text-success text-center p-5 mb-4">STUDENT MARK LIST</h1>
+                <form action="" class=" shadow-rounded">
+                    <div class="d-flex  gap-5">
+                        <input type="text" placeholder="Enter student name" class="form-control w-100" id="studentName" >
+                        <input type="text " placeholder="Enter mark" class="form-control w-100" id="studentMark">
+                        <button onclick="Addstudent()" type="button" class="btn btn-success w-100 btn-sm ">Add
+                            student</button>
+                    </div>
+                </form>
+                <table class="table table-bordered w-full mt-5" id="studentTable">
+                    <thead>
+                        <tr>
+                            <th class="p-3 bg-success">Sl No</th>
+                            <th class="p-3 bg-success">Student Name</th>
+                            <th class="p-3 bg-success">Mark</th>
+                            <th class="p-3 bg-success">Grade</th>
+                            <th class="p-3 bg-success">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="result">
+                       
+
+                    </tbody>
+                </table>
+            </div>
+            <div class="col-4"></div>
+        </div>
+
+    </div>
+
+
+
+</body>
+<script src="./script.js"></script>
+
+</html>
